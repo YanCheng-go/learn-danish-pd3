@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PD3 study plan</title>
+<meta name="claude:search" content="A six-month study plan for the Danish language exam Prøve i Dansk 3 (PD3) and the medborgerskabsprøve, with 2027 registration deadlines and exam dates and links to official practice papers. Each month has a focus and a checklist of tasks you tick off, with progress bars per month. Red and white page with a month-by-month timeline, a weekly study template and the exam parts. Also called a Danish exam prep schedule or language study tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#160b0e);--ink:light-dark(#141414,#f4eeee);--red:#c8102e;--soft:light-dark(#fbe9ec,#2a1419);--mute:light-dark(#5b5b5b,#b9acae);--line:light-dark(#ead3d7,#3a2228)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.5vw,34px);font-weight:800;margin-bottom:20px}
+h3{font-size:20px;font-weight:800}
+p{margin:0 0 12px;max-width:70ch}
+.hero{background:var(--red);color:#fff}
+.hero p{color:#fff;font-size:17px}
+.lede{display:flex;flex-wrap:wrap;gap:12px 32px;margin:16px 0 28px}
+.lede b{font-family:Archivo,sans-serif;font-size:28px;display:block;line-height:1.1}
+.lede span{font-size:14px;opacity:.9}
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.tl a{display:block;color:var(--red);background:#fff;border-radius:6px;padding:14px 12px;text-decoration:none;min-height:150px;position:relative;overflow:hidden}
+.tl a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tl small{font-size:13px;color:#7a1020;display:block}
+.tl strong{font-family:Archivo,sans-serif;font-size:22px;display:block;line-height:1.1;margin:4px 0}
+.tl em{font-style:normal;font-size:14px;color:#3a1218}
+.tl i{position:absolute;left:0;bottom:0;height:8px;background:var(--red);transition:width .3s}
+.tl a.exam{background:#141414;color:#fff}.tl a.exam small,.tl a.exam em{color:#f3c9d0}.tl a.exam i{background:#fff}
+@media(max-width:760px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tl a{min-height:120px}}
+.nav{display:flex;gap:8px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:600}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}
+.m{border:1px solid var(--line);border-radius:8px;padding:20px;scroll-margin-top:16px}
+.m header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:4px}
+.m .pct{font-family:Archivo,sans-serif;font-weight:800;color:var(--red);font-size:20px}
+.m .goal{color:var(--mute);font-size:15px;margin-bottom:12px}
+.bar{height:6px;background:var(--soft);border-radius:3px;margin-bottom:12px}.bar i{display:block;height:100%;background:var(--red);border-radius:3px;transition:width .3s}
+ul{list-style:none;margin:0;padding:0}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
+input[type=checkbox]{appearance:none;flex:none;width:22px;height:22px;border:2px solid var(--red);border-radius:4px;margin:1px 0 0;display:grid;place-content:center;cursor:pointer;background:var(--bg)}
+input[type=checkbox]:checked{background:var(--red)}
+input[type=checkbox]:checked::after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg)}
+input[type=checkbox]:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input:checked+span{color:var(--mute);text-decoration:line-through}
+.alt{background:var(--soft)}
+.week{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.day{background:var(--bg);border-radius:8px;padding:16px}
+.day b{display:block;font-family:Archivo,sans-serif;font-size:18px}
+.day .h{color:var(--red);font-weight:600;font-size:14px}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.parts div{border-top:6px solid var(--red);padding-top:12px}
+.parts ul li{padding:6px 0;border-top:1px solid var(--line)}
+.dates{display:grid;gap:8px}.dates li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;background:var(--bg);border-radius:6px;padding:12px 16px}.dates b{font-family:Archivo,sans-serif;font-size:18px}.dates li.due{background:var(--red);color:#fff}
+.papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px}.papers li{background:var(--bg);border-radius:6px}.papers a{display:block;padding:12px 16px;min-height:44px;font-weight:600}
+@media(max-width:500px){.dates li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+a{color:var(--red)}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid var(--red);background:transparent;color:var(--red);cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band hero"><div class="in">
+<h1>PD3 study plan</h1>
+<p>From DU3 module 3 to PD3 summer 2027 and the medborgerskabsprøve. About 6½ hours a week outside class. Tick tasks as you go; progress stays in this browser.</p>
+<div class="lede">
+<div><b>1 Mar</b><span>register for PD3</span></div>
+<div><b>11 May</b><span>written exam</span></div>
+<div><b>14–25 Jun</b><span>oral exam</span></div>
+<div><b id="total">0%</b><span>of the plan done</span></div>
+</div>
+<nav class="tl" id="tl" aria-label="Months"></nav>
+</div></section>
+
+<nav class="band nav in" style="padding-block:16px" aria-label="Sections"><a href="#dates">Key dates</a><a href="#plan">Monthly plan</a><a href="#papers-s">Practice papers</a><a href="#weekly">Weekly template</a><a href="#exam">The exam</a><a href="#todo">Left for you</a></nav>
+
+<section class="band alt" id="dates-s"><div class="in" id="dates-w">
+<h2 id="dates">Two deadlines come first</h2>
+<ul class="dates" id="dates-l"></ul>
+<p class="note">From SIRI’s official page, checked 21 Dec 2026. You register with a test centre, usually your language school, and your place is confirmed only once the fee is paid.</p>
+</div></section>
+
+<section class="band" id="plan"><div class="in">
+<h2>Month by month</h2>
+<div class="months" id="months"></div>
+<p class="note">Assumes you are in DU3. PD3 closes module 5: on module 5 by the exam, you sit it as a course student with no fee. <button id="reset" type="button">Clear all ticks</button></p>
+</div></section>
+
+<section class="band alt" id="weekly"><div class="in">
+<h2>A normal week, about 6½ hours</h2>
+<div class="week" id="week"></div>
+</div></section>
+
+<section class="band" id="exam"><div class="in">
+<h2>What PD3 tests: reading, writing, speaking</h2>
+<div class="parts" id="parts"></div>
+<p class="note">From SIRI’s PD3 page, checked 21 Dec 2026. There is no listening part.</p>
+</div></section>
+
+<section class="band alt" id="papers-s"><div class="in">
+<h2>Official practice papers</h2>
+<p>No written or reading exam from 2024–2026 is public; the newest official material is the 2024 oral booklet. The May 2025 writing grading guide survives as a web archive copy; later guides sit on SIRI’s assessor site, behind a login. Praxis word lists are free extras from a commercial book. Keep the official reading set unseen for April’s first mock. Links checked 21 Dec 2026.</p>
+<ul class="papers" id="papers"></ul>
+</div></section>
+
+<section class="band" id="todo"><div class="in">
+<h2>Left for you</h2>
+<div class="months"><div class="m"><ul id="left"></ul></div></div>
+<p class="note">Official dates: <a href="https://danskogproever.dk/tilmeldingsfrister-og-proevedatoer/">danskogproever.dk</a>. Also useful: <a href="https://www.dr.dk">dr.dk</a> news, the <a href="https://ordnet.dk/ddo">ordnet.dk</a> dictionary, the DR LYD app.</p>
+</div></section>
+
+<script>
+{
+const M=[
+{id:"jan",m:"January",f:"Baseline and sign-up",g:"Learn where you stand in all three parts and start speaking weekly.",t:[
+"Write the 2022 writing task by hand in 2½ h; compare with the passed answer and the graded answers in the May 2025 guide",
+"Do one reading test from a practice book; keep the official 2023 reading set unseen for April",
+"Record a 2-min talk on a social topic, then answer 3 follow-up questions; note your weakest part",
+"Ask your school if you will be on module 5 by summer 2027 (course student, no fee) or must register as self-study",
+"Book a weekly native-speaker hour (sprogcafé, library, colleague)",
+"Set up Anki: 15 new words a day; read 1 dr.dk article and hear 15 min of Danish radio daily"]},
+{id:"feb",m:"February",f:"Reading speed",g:"Find answers fast; keep the weekly recorded talk going.",t:[
+"Delprøve 1: 15 fact questions in 25 min; practise scanning with a timer",
+"Delprøve 2B: put missing paragraphs back (cut articles into paragraphs)",
+"Delprøve 3: practise gap-filling; learn the 4 Praxis 2025 word lists",
+"Read 2 longer articles a week (Politiken, DR Viden) and summarise each in 5 sentences",
+"Every week: record a 2-min talk on one likely topic and answer 3 questions",
+"Register for PD3 summer 2027 before 1 March 2027"]},
+{id:"mar",m:"March",f:"Writing",g:"Two handwritten texts a week, aimed at the grading rules.",t:[
+"Delprøve 1: answer an email that asks four questions, covering all four",
+"Delprøve 2: 200+ words on a social topic, 2A with a table or 2B with a theme box",
+"Answer the 3 numbered points in order and stick to them; give point 3 (the discussion) the most words",
+"Write by hand, timed, with a paper dictionary, as in the exam",
+"Get every text corrected; keep a list of repeated errors (word order, inversion, en/et, past tense)",
+"Compare your texts with the answers graded 12, 7 and 02 in the May 2025 guide",
+"Learn 20 linking words (derfor, desuden, til gengæld, alligevel…)"]},
+{id:"apr",m:"April",f:"Written mocks and culture test",g:"Three full written mocks, each a 4 h weekend block.",t:[
+"Mock 1: the unseen official 2023 reading set plus the 2023 writing exam (archive copy)",
+"Mock 2: a practice-book reading test plus the 2015 writing task in the May 2025 guide",
+"Mock 3: a practice-book reading test plus a writing task from your teacher",
+"Register for medborgerskabsprøven before 21 April 2027",
+"Read or listen to SIRI’s free medborgerskabsprøve study material, 15 min a day",
+"Prepare 8–10 likely oral topics from the official topic guide: key facts, your opinion, 10 key words each"]},
+{id:"may",m:"May",f:"Written exam, culture test, oral",g:"Written exam 11 May, culture test 26 May, speaking every day after.",x:1,t:[
+"Final review of your error list and vocabulary deck",
+"Take the PD3 written exam on 11 May 2027",
+"Finish SIRI’s medborgerskabsprøve material (pass = 20 of 25 correct)",
+"Take medborgerskabsprøven on 26 May 2027",
+"Drill the 2-min talk on each prepared topic: intro, 2–3 points, close, then questions",
+"Oral delprøve 2: practise unprepared topics with the 2024 examiner booklet and picture sheet"]},
+{id:"jun",m:"June",f:"Oral exam",g:"Topic arrives a week before; the oral counts double.",x:1,t:[
+"When your topic arrives, write your one-page A4 of notes",
+"Rehearse the talk out loud every day, recorded",
+"Practise phrases to agree, disagree and give reasons",
+"Watch the official video of a passed presentation",
+"Mock oral exam with your teacher, if offered",
+"Take the PD3 oral exam (date from your school, 14–25 June 2027)"]}];
+const W=[
+["Monday","45 min","Reading and vocabulary"],
+["Tuesday","45 min","Writing, or this month’s focus"],
+["Wednesday","45 min","Reading and vocabulary"],
+["Thursday","45 min","Speaking: record a 2-min talk, answer 3 questions"],
+["Weekly","1 h","Conversation with a native speaker"],
+["Weekend","1.5 h","One timed exam part; in April a 4 h written mock instead"],
+["Every day","10 min","Anki and Danish radio on the commute"]];
+const P=[
+["Reading (90 min, no aids)",["Delprøve 1: 15 fact questions in a text collection, 25 min","Delprøve 2A: text with multiple-choice questions","Delprøve 2B: text with 5 missing paragraphs","Delprøve 3: text with 8 gaps, 4 options each","2A, 2B and 3 share 65 min"]],
+["Writing (2½ h, by hand, dictionary allowed)",["Delprøve 1: answer an email that asks 4 questions","Delprøve 2: social topic, 200+ words","2A with a table or chart, or 2B with a box of 6 themes","Skip delprøve 1 and you cannot pass; skip delprøve 2 and you cannot get 12"]],
+["Oral (about 5 + 5 min, counts double)",["Delprøve 1: topic assigned by your teacher or test centre from module 5 themes, given a week before; you cannot ask for one","2-min presentation with one A4 page of notes, then questions","Delprøve 2: unprepared topic picked from 3, then questions","Pass: average grade 2.0 or more, level B2"]]];
+const D=[
+["1 Mar 2027","Last day to register for PD3 summer 2027",1],
+["21 Apr 2027","Last day to register for medborgerskabsprøven",1],
+["11 May 2027","PD3 written exam, same day nationwide",0],
+["26 May 2027","Medborgerskabsprøven: 25 questions, 30 min, pass with 20 correct",0],
+["14–25 Jun 2027","PD3 oral exam; your school sets the day",0],
+["30 Aug 2027","Backup: PD3 winter registration (written 9 Nov, oral 6–17 Dec), per test centres, not yet on SIRI’s page",0],
+["20 Oct 2027","Backup: medborgerskabsprøve winter registration (test 24 Nov), per test centres",0]];
+const S=[
+["Reading 1 · task booklet, summer 2023","https://danskogproever.dk/media/n3iio431/pd3-laeseforstaaelse-1-opgavehaefte-sommer-2023.pdf"],
+["Reading 1 · text collection, summer 2023","https://danskogproever.dk/media/szzplwje/pd3-tekstsamling-sommer-2023.pdf"],
+["Reading 1 · answer key","https://danskogproever.dk/media/f5dlnjbt/rettenoegle-dp3-delproeve-1-sommer-2023-pdf.pdf"],
+["Reading 2 · task booklet, summer 2023","https://danskogproever.dk/media/slkdckdc/pd3-laeseforstaaelse-2-opgavehaefte-sommer-2023.pdf"],
+["Reading 2 · text booklet, summer 2023","https://danskogproever.dk/media/nj1d0ymo/pd3-laeseforstaaelse-2-teksthaefte-sommer-2023.pdf"],
+["Reading 2A, 2B, 3 · answer key","https://danskogproever.dk/media/wo5gwhyp/rettenoegle-pd3-delproeve-2a-2b-og-3-sommer-2023.pdf"],
+["Oral · examiner booklet with real topics, summer 2024 (newest)","https://danskogproever.dk/media/prob2ifo/censor-og-eksaminatorhaefte-pd3-mdt.pdf"],
+["Oral · rules for choosing your topic, January 2025","https://danskogproever.dk/media/dgxjs3fa/vejledning-om-valg-af-emner.pdf"],
+["Oral · grading guide, December 2024 (web archive copy)","https://web.archive.org/web/20250912015010/https://danskogproever.dk/media/1zha4y3g/bedoemmelsesvejledning-pd3-mdt-december-2024.pdf"],
+["Writing · grading guide May 2025: answers graded 12 to −3, with reasons (web archive copy)","https://web.archive.org/web/20250912040004/https://danskogproever.dk/media/awxhrdxb/bedoemmelsesvejledning-pd3-skr-maj-2025.pdf"],
+["Writing · exam, summer 2023 (web archive copy)","https://web.archive.org/web/20250420065952/https://danskogproever.dk/media/om5a5hgr/pd3-skriftlig-fremstilling-sommer-2023.pdf"],
+["Writing · exam, summer 2022","https://danskogproever.dk/media/apahvtdf/pd3-skriftlig-fremstilling-sommer-2022.pdf"],
+["Writing · a passed answer","https://danskogproever.dk/media/ncfhgdmf/260921-pd3-besvarelse-002.pdf"],
+["Oral · picture booklet for delprøve 2","https://danskogproever.dk/media/u0hdwfmo/eksempel-pd3-mundtlig-kommunikation-opgave.pdf"],
+["Oral · video of a passed presentation (mp4)","https://danskogproever.dk/media/wruhpy12/pd3-praes-9.mp4"],
+["Praxis word list · verbs, reading delprøve 3, 2025","https://storage-cdn.alinea.dk/2025-12/Ordlister-Verber-delproeve-3-Bliv-klar-3---revideret-udgave-V25_H7rYyZA6XCpj.pdf"],
+["Praxis word list · nouns, reading delprøve 3, 2025","https://storage-cdn.alinea.dk/2025-12/Ordlister-Substantiver-delproeve-3-Bliv-klar-3---revideret-udgave-V25_0NaDtoYI0jI1.pdf"],
+["Praxis word list · adjectives, reading delprøve 3, 2025","https://storage-cdn.alinea.dk/2025-11/Ordlister-Adjektiver-delproeve-3-Bliv-klar-3-V25_Do8prBfNutGb.pdf"],
+["Praxis word list · adverbs and conjunctions, reading delprøve 3, 2025","https://storage-cdn.alinea.dk/2025-11/Ordlister-Adverbier-og-konjunktioner-delproeve-3-Bliv-klar-3-V25_VTZeIFo1P6RN.pdf"]];
+const L=["Register for PD3 with your school or another test centre by 1 March 2027 (free on module 5; about 1,646 kr in 2026 if self-study, which your municipality may pay)","Register for medborgerskabsprøven by 21 April 2027 (fee about 946 kr at Clavis; 2027 fee not yet announced)","Check the current permanent residence rules on nyidanmark.dk: which tests you need depends on your case","Ask your school if you will be on module 5 by summer 2027 (course student, no fee) or must register as self-study","Buy a PD3 practice book (e.g. Praxis “Bliv klar til Prøve i Dansk 3”) for extra reading tests: only one official reading set is public","Book a weekly native-speaker conversation slot"];
+const K="pd3-plan-v2";
+let s={};try{s=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+const $=i=>document.getElementById(i);
+$("tl").innerHTML=M.map(o=>`<a href="#${o.id}" class="${o.x?"exam":""}"><small>${o.m}</small><strong>${o.f}</strong><em id="tp-${o.id}"></em><i id="tb-${o.id}"></i></a>`).join("");
+$("months").innerHTML=M.map(o=>`<article class="m" id="${o.id}"><header><h3>${o.m}: ${o.f}</h3><span class="pct" id="p-${o.id}"></span></header><p class="goal">${o.g}</p><div class="bar"><i id="b-${o.id}"></i></div><ul>${o.t.map((t,i)=>`<li><label><input type="checkbox" id="${o.id}-${i}"><span>${t}</span></label></li>`).join("")}</ul></article>`).join("");
+$("week").innerHTML=W.map(w=>`<div class="day"><b>${w[0]}</b><span class="h">${w[1]}</span><div>${w[2]}</div></div>`).join("");
+$("parts").innerHTML=P.map(p=>`<div><h3>${p[0]}</h3><ul>${p[1].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+$("dates-l").innerHTML=D.map(d=>`<li class="${d[2]?"due":""}"><b>${d[0]}</b><span>${d[1]}</span></li>`).join("");
+$("papers").innerHTML=S.map(p=>`<li><a href="${p[1]}">${p[0]}</a></li>`).join("");
+$("left").innerHTML=L.map((t,i)=>`<li><label><input type="checkbox" id="left-${i}"><span>${t}</span></label></li>`).join("");
+const draw=()=>{let d=0,n=0;for(const o of M){const k=o.t.filter((_,i)=>s[`${o.id}-${i}`]).length,p=Math.round(k/o.t.length*100);d+=k;n+=o.t.length;$("p-"+o.id).textContent=p+"%";$("b-"+o.id).style.width=p+"%";$("tb-"+o.id).style.width=p+"%";$("tp-"+o.id).textContent=`${k} of ${o.t.length} done`}$("total").textContent=Math.round(d/n*100)+"%"};
+for(const c of document.querySelectorAll("input[type=checkbox]")){c.checked=!!s[c.id];c.addEventListener("change",()=>{if(c.checked)s[c.id]=1;else delete s[c.id];save();draw()})}
+$("reset").addEventListener("click",()=>{s={};save();for(const c of document.querySelectorAll("input[type=checkbox]"))c.checked=false;draw()});
+draw();
+}
+</script>
+</body>
+</html>
