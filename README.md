@@ -21,3 +21,4 @@ A six-month study plan for the Danish language exam Prøve i Dansk 3 (PD3), summ
     - [Oral (about 5 + 5 min, counts double)](docs/exam/oral.md)
 - [Official practice papers](docs/practice-papers.md)
 - [Sign-ups and preparation](docs/sign-ups.md)
+- [Prompts for learning with AI](docs/prompts.md)
